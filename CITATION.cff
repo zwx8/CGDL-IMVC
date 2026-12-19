@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this software."
+title: "Credibility-Guided Dual-Level Learning for Incomplete Multi-View Classification"
+authors:
+  - family-names: Zhang
+    given-names: Wenxin
+  - family-names: Guo
+    given-names: Qingbei
+  - family-names: Zhang
+    given-names: Tianhong
